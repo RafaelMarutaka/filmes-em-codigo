@@ -1,0 +1,187 @@
+{
+ "trilha": {
+  "estilo": "noite",
+  "db": -18,
+  "bpm": 68,
+  "semente": 3,
+  "partes": [
+   {
+    "em": "pontinho,",
+    "estilo": "tensao"
+   },
+   {
+    "em": "abri",
+    "estilo": "amanhecer",
+    "db": -15
+   }
+  ]
+ },
+ "cortes": {
+  "som": "sopro",
+  "db": -28
+ },
+ "efeitos": [
+  {
+   "em": "amanhece.",
+   "som": "vento",
+   "db": -24
+  },
+  {
+   "em": "lanterna,",
+   "som": "acende",
+   "db": -19
+  },
+  {
+   "em": "apaga,",
+   "som": "apaga",
+   "db": -12,
+   "atraso": 0.08
+  },
+  {
+   "em": "junto.",
+   "som": "batida",
+   "db": -20
+  },
+  {
+   "em": "fraquinha.",
+   "som": "tremula",
+   "db": -22
+  },
+  {
+   "em": "escapa",
+   "som": "vento",
+   "db": -24
+  },
+  {
+   "em": "inverno,",
+   "som": "vento",
+   "db": -22
+  },
+  {
+   "em": "apagou.",
+   "som": "apaga",
+   "db": -12,
+   "atraso": 0.1
+  },
+  {
+   "em": "abri",
+   "som": "brilho",
+   "db": -18
+  },
+  {
+   "em": "dourada,",
+   "som": "acende",
+   "db": -18
+  },
+  {
+   "em": "olhos.",
+   "som": "sino",
+   "db": -22
+  },
+  {
+   "em": "vidro.",
+   "som": "batida",
+   "db": -16
+  },
+  {
+   "em": "cem.",
+   "som": "brilho",
+   "db": -20
+  },
+  {
+   "em": "andar.",
+   "som": "sino",
+   "db": -14
+  },
+  {
+   "em": "amanheceu.",
+   "som": "brilho",
+   "db": -16
+  },
+  {
+   "em": "Comenta",
+   "som": "sino",
+   "db": -18
+  },
+  {
+   "em": "balde",
+   "som": "batida",
+   "db": -22
+  },
+  {
+   "em": "calor.",
+   "som": "brilho",
+   "db": -24
+  },
+  {
+   "em": "relógio,",
+   "som": "sino",
+   "db": -20
+  },
+  {
+   "em": "caderno.",
+   "som": "tremula",
+   "db": -22
+  },
+  {
+   "em": "passa.",
+   "som": "brilho",
+   "db": -20
+  },
+  {
+   "em": "nasceu,",
+   "som": "brilho",
+   "db": -22
+  },
+  {
+   "em": "diminuir.",
+   "som": "tremula",
+   "db": -20
+  },
+  {
+   "em": "pontinho,",
+   "som": "tremula",
+   "db": -18
+  },
+  {
+   "em": "telhado",
+   "som": "vento",
+   "db": -22
+  },
+  {
+   "em": "maior.",
+   "som": "brilho",
+   "db": -16
+  },
+  {
+   "em": "pés,",
+   "som": "brilho",
+   "db": -20
+  },
+  {
+   "em": "menino",
+   "som": "acende",
+   "db": -20
+  },
+  {
+   "em": "correndo,",
+   "som": "sopro",
+   "db": -20
+  },
+  {
+   "em": "janelas,",
+   "som": "brilho",
+   "db": -20
+  },
+  {
+   "em": "subindo",
+   "som": "vento",
+   "db": -20
+  },
+  {
+   "em": "sol",
+   "som": "brilho",
+   "db": -18
+  }
+ ]
+}

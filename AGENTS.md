@@ -47,7 +47,7 @@ If the user hasn't picked a style:
 - Then ask them to type the name. The list goes in your own message (a command's output isn't shown to them), and the question is plain text, not `AskUserQuestion`: its few options would hide the rest of the list.
 
 <!-- style-list:start -->
-All 103 styles · 全部风格:
+All 104 styles · 全部风格:
 
 - **Edição e documentário** (8): Notícia com Legendas, Cinejornal Anos 20, Contagem Regressiva em Tela Dividida, Sinfonia da Cidade, Investigação Visual, Montagem Construtivista, Lousa Tática Esportiva, Telejornal
 - **Pintura e ilustração** (5): Livro Infantil de Giz de Cera, Pincel de Aquarela, Pintura a Óleo com Textura, Croqui Urbano a Nanquim e Aguada, Ilustração Científica em Lápis de Cor
@@ -56,7 +56,7 @@ All 103 styles · 全部风格:
 - **Gravura e impressão** (8): Impressão Risograph, Dossiê em Retícula, Xilogravura, Gravura em Metal, Pôster de Viagem em Serigrafia, Plano-Sequência em Raspagem, Pop Art, Colagem de Gravuras Antigas
 - **Design gráfico e tipografia** (8): Motion Design Suíço, Abertura de Filme de Espião Anos 60, Art Déco, Pictogramas Animados, Formas Bauhaus, Explicação com Zoom de Escala, Cortes Rápidos de Texto ✦, Ritmo de Silhuetas
 - **Diagramas em linha** (8): Planta Técnica (Blueprint), Infográfico Isométrico, Desmontagem em Vista Explodida, Corte em Traço, Mecanismo com Cores por Peça, Manual de Instruções, Plotter de Caneta, Diagrama de Linha de Montagem
-- **Desenho animado** (7): Desenho Animado Anos 30, Anime Anos 80, Desenho de Sitcom Sci-Fi, Desenho Retrô Anos 50, História em Desenho Cômico ✦, Quadrinhos de Mangá ✦, Contos em Desenho 2D
+- **Desenho animado** (8): Desenho Animado Anos 30, Anime Anos 80, Desenho de Sitcom Sci-Fi, Desenho Retrô Anos 50, História em Desenho Cômico ✦, Quadrinhos de Mangá ✦, Contos em Desenho 2D, Conto da Regra
 - **Videogame** (4): RPG em Pixel 16-bit, Pixel Art 2.5D, Maratona de Minigames, Game Show de Ritmo
 - **Película e fita** (5): Terminal ASCII de Tubo, Cinema Mudo Anos 20, Fita Perdida (Found Footage), Película Riscada, Dupla Exposição
 - **Telas e interfaces** (6): Apresentação Tech Escura, Gravação de Tela com Mascote, Holograma Sci-Fi, Tour de App na Mesa, Filme em Planilha, Pontilhado 1-bit

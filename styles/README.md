@@ -101,6 +101,7 @@ Users may name a style in English, in Chinese, by a name it had before (Formerly
 | História em Desenho Cômico | 搞笑历史卡通 | [`comic-history`](comic-history/STYLE.md) | *One Piece of Paper* | Comic History Cartoon |
 | Quadrinhos de Mangá | 黑白漫画分格 | [`manga-panels`](manga-panels/STYLE.md) | *KOMA ONE: Thirty Frames a Second* | Manga Panels |
 | Contos em Desenho 2D | 平面动画小故事 | [`contos-desenho-2d`](contos-desenho-2d/STYLE.md) | *O mundo do depois* | Flat 2D Story Cartoon |
+| Conto da Regra | 规则小故事 | [`conto-da-regra`](conto-da-regra/STYLE.md) | *A cidade das lanternas* | Rule Tale |
 
 ## Videogame · Games · 电子游戏
 

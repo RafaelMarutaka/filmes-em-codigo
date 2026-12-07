@@ -1,11 +1,11 @@
 # 🎬 Filmes em Código
 
-**103 estilos de filme pra fazer vídeos curtos inteiros em código, com o Claude.**
+**104 estilos de filme pra fazer vídeos curtos inteiros em código, com o Claude.**
 Você escolhe o estilo, conta a história e o filme sai pronto: imagem, animação, narração e legenda.
 
 Biblioteca privada de **Rafael Marutaka** · usada pela skill `filmes-em-codigo`.
 
-**▶ [Abrir a galeria com os 103 filmes](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/)**
+**▶ [Abrir a galeria com os 104 filmes](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/)**
 
 ---
 
@@ -20,7 +20,7 @@ Biblioteca privada de **Rafael Marutaka** · usada pela skill `filmes-em-codigo`
 
 A skill baixa esta biblioteca pra `~/filmes-em-codigo` na primeira vez. Cada filme fica numa pasta própria, com o código-fonte e o vídeo final.
 
-## Os estilos (103)
+## Os estilos (104)
 
 - **Edição e documentário** (8): Notícia com Legendas, Cinejornal Anos 20, Contagem Regressiva em Tela Dividida, Sinfonia da Cidade, Investigação Visual, Montagem Construtivista, Lousa Tática Esportiva, Telejornal
 - **Pintura e ilustração** (5): Livro Infantil de Giz de Cera, Pincel de Aquarela, Pintura a Óleo com Textura, Croqui Urbano a Nanquim e Aguada, Ilustração Científica em Lápis de Cor
@@ -29,7 +29,7 @@ A skill baixa esta biblioteca pra `~/filmes-em-codigo` na primeira vez. Cada fil
 - **Gravura e impressão** (8): Impressão Risograph, Dossiê em Retícula, Xilogravura, Gravura em Metal, Pôster de Viagem em Serigrafia, Plano-Sequência em Raspagem, Pop Art, Colagem de Gravuras Antigas
 - **Design gráfico e tipografia** (8): Motion Design Suíço, Abertura de Filme de Espião Anos 60, Art Déco, Pictogramas Animados, Formas Bauhaus, Explicação com Zoom de Escala, Cortes Rápidos de Texto ✦, Ritmo de Silhuetas
 - **Diagramas em linha** (8): Planta Técnica (Blueprint), Infográfico Isométrico, Desmontagem em Vista Explodida, Corte em Traço, Mecanismo com Cores por Peça, Manual de Instruções, Plotter de Caneta, Diagrama de Linha de Montagem
-- **Desenho animado** (7): Desenho Animado Anos 30, Anime Anos 80, Desenho de Sitcom Sci-Fi, Desenho Retrô Anos 50, História em Desenho Cômico ✦, Quadrinhos de Mangá ✦, Contos em Desenho 2D
+- **Desenho animado** (8): Desenho Animado Anos 30, Anime Anos 80, Desenho de Sitcom Sci-Fi, Desenho Retrô Anos 50, História em Desenho Cômico ✦, Quadrinhos de Mangá ✦, Contos em Desenho 2D, Conto da Regra
 - **Videogame** (4): RPG em Pixel 16-bit, Pixel Art 2.5D, Maratona de Minigames, Game Show de Ritmo
 - **Película e fita** (5): Terminal ASCII de Tubo, Cinema Mudo Anos 20, Fita Perdida (Found Footage), Película Riscada, Dupla Exposição
 - **Telas e interfaces** (6): Apresentação Tech Escura, Gravação de Tela com Mascote, Holograma Sci-Fi, Tour de App na Mesa, Filme em Planilha, Pontilhado 1-bit
@@ -46,7 +46,7 @@ O índice completo, com a pasta de cada estilo, está em [`styles/README.md`](st
 
 | Pasta | O que tem |
 |---|---|
-| `styles/` | os 103 estilos (regras e código de demonstração) |
+| `styles/` | os 104 estilos (regras e código de demonstração) |
 | `core/` | motor de render, legendas, áudio e exportação |
 | `tools/` | ferramentas de apoio |
 | `AGENTS.md`, `DIRECTOR.md`, `TECHNIQUE.md` | guias de produção que o Claude segue |
